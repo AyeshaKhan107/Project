@@ -1,6 +1,4 @@
 import { NextResponse } from "next/server";
-import { connectDB } from "@/lib/mongoose";
-import Note from "@/models/Note";
 
 // GET /api/notes/:id → fetch one note
 export async function GET(req, { params }) {
