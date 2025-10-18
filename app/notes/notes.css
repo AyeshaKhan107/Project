@@ -1,0 +1,79 @@
+.notes-section {
+  padding: 3rem;
+  text-align: center;
+  background-color: var(--bg-color, #f5fff9);
+  min-height: 100vh;
+}
+
+.notes-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1b4332;
+}
+
+.notes-desc {
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.note-card {
+  border-radius: 1rem;
+  padding: 1.5rem;
+  color: #0a0a0a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.note-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.note-meta {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+}
+
+.table-heading {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1b4332;
+}
+
+.notes-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.notes-table th,
+.notes-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.notes-table th {
+  background-color: #1b4332;
+  color: #1b4332;
+}
+
+.notes-table tr:hover {
+  background-color: #d8f3dc;
+}

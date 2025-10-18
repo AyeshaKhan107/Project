@@ -1,0 +1,2 @@
+import Nav from '../components/Nav';
+export default function Home(){return (<div className="container"><div className="header"><h1>Next Notes — Aisha</h1></div><Nav /><div className="card"><h2>Welcome</h2><p className="small">Dark/minimal notes app. Go to /notes to manage notes.</p></div></div>)}
